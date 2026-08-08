@@ -1,8 +1,25 @@
 # AgentOS
 
-> Un Sistema Operativo de Ingeniería cuya misión es reducir el tiempo humano de desarrollo en un 99%.
+> Engineering Operating Platform Headless. Su misión: reducir en un **99%** el tiempo humano necesario para construir software.
 
-AgentOS no es un IDE. No es un framework de agentes. No es DevOps. Es la **capa de patrimonio** de una organización de ingeniería: todo lo que se construye una vez queda disponible para siempre.
+AgentOS **no** es un IDE. **No** es un Dashboard. **No** es un sistema de agentes. **No** es DevOps. Es la **oficina digital** desde la cual un humano o un ecosistema de agentes crea, mantiene y opera cualquier producto de software: la **capa de patrimonio** de una organización de ingeniería, donde todo lo que se construye una vez queda disponible para siempre.
+
+## Núcleo e interfaces
+
+Toda la lógica de negocio vive en **AgentOS Core**. Las interfaces son **únicamente clientes del Core**:
+
+| Interfaz        | Rol                                 |
+| --------------- | ----------------------------------- |
+| AgentOS Web     | Cliente del Core (navegador)        |
+| AgentOS Desktop | Cliente del Core (escritorio)       |
+| AgentOS Mobile  | Cliente del Core (móvil)            |
+| AgentOS CLI     | Cliente del Core (terminal)         |
+| AgentOS API     | Contrato HTTP de capacidades        |
+| AgentOS SDK     | Cliente programático del Core       |
+
+- Todas las interfaces consumen **exactamente las mismas capacidades**. Ninguna tiene privilegios especiales.
+- Cualquier **Actor** (humano, agente autónomo, sistema externo, API, otra plataforma, otra instancia de AgentOS, organización) consume los mismos contratos y capacidades (ADR-0007).
+- Regla de diseño: si una funcionalidad solo es accesible desde una interfaz y no desde el Core, está **mal ubicada**.
 
 ## Principios rectores
 
@@ -11,6 +28,7 @@ AgentOS no es un IDE. No es un framework de agentes. No es DevOps. Es la **capa 
 3. **Todo proceso repetitivo evoluciona hacia un agente determinístico.**
 4. **Los agentes en PRODUCTION son inmutables.** Toda mejora genera una nueva versión (semver) con su propio ciclo de vida.
 5. **Arquitectura modular, desacoplada, versionada, documentada, testeada, medible y reutilizable.**
+6. **Interfaces = clientes puros del Core.** Ninguna interfaz ni actor tiene privilegios especiales; todos consumen las mismas capacidades.
 
 ## Ciclo de vida de un agente
 
