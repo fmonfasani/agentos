@@ -2,6 +2,8 @@
 
 > Engineering Operating Platform Headless. Su misión: reducir en un **99%** el tiempo humano necesario para construir software.
 
+**La especificación es la fuente de verdad:** `spec/MASTER_SPEC.md`. Nada se implementa sin estar especificado; el código es solo una implementación.
+
 AgentOS **no** es un IDE. **No** es un Dashboard. **No** es un sistema de agentes. **No** es DevOps. Es la **oficina digital** desde la cual un humano o un ecosistema de agentes crea, mantiene y opera cualquier producto de software: la **capa de patrimonio** de una organización de ingeniería, donde todo lo que se construye una vez queda disponible para siempre.
 
 ## Núcleo e interfaces
@@ -105,4 +107,4 @@ node cli/dist/cli.js workflow run workflows/example.json
 
 ## Roadmap
 
-Ver `knowledge/ROADMAP.md`.
+Ver `spec/10_roadmap/ROADMAP.md` (fuente de verdad) y `knowledge/ROADMAP.md` (espejo de transición).
