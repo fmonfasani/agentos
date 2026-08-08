@@ -1,0 +1,18 @@
+node_modules/
+dist/
+*.log
+.DS_Store
+.agentos/
+workspace/
+.vitest/
+coverage/
+
+# repos de dominio (cada uno tiene su propio .git y remote)
+/agents/
+/cli/
+/connectors/
+/core/
+/knowledge/
+/orchestrator/
+/registry/
+/templates/
