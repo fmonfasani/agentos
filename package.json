@@ -6,6 +6,7 @@
   "type": "module",
   "workspaces": [
     "core",
+    "actor",
     "registry",
     "orchestrator",
     "connectors",

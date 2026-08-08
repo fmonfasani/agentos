@@ -8,6 +8,7 @@ workspace/
 coverage/
 
 # repos de dominio (cada uno tiene su propio .git y remote)
+/actor/
 /agents/
 /cli/
 /connectors/

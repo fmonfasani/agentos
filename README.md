@@ -53,6 +53,7 @@ Cada repositorio tiene **una única responsabilidad** y permite que decenas de a
 | Repo             | Responsabilidad                                                        |
 | ---------------- | ---------------------------------------------------------------------- |
 | `core`           | Kernel: tipos, esquemas, state machine, semver, determinismo. Zero deps |
+| `actor`          | Actor-Centric: identidad, capacidades, autorización, servicios stateless |
 | `registry`       | Catálogo de activos: formato, validación, versionado, búsqueda         |
 | `orchestrator`   | Ejecución de workflows determinísticos paso a paso                     |
 | `connectors`     | Adaptadores de infraestructura: filesystem, shell, git, http, llm      |
